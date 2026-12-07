@@ -1,6 +1,7 @@
 baseURL: "https://skaurora.github.io/"
 title: ExampleSite
-paginate: 5
+pagination:
+  pagerSize: 5
 theme: PaperMod
 
 enableRobotsTXT: true
@@ -96,7 +97,7 @@ params:
     hiddenInSingle: true # hide on single page
 
   editPost:
-    URL: "https://github.com/skaurora.github.io/content"
+    URL: "https://github.com/skaurora/skaurora.github.io/tree/main/content"
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
 
